@@ -1,0 +1,28 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.dbmdl
+*.jfm
+*.publishsettings
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Publish profiles user-specific
+*.pubxml.user
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional: nếu appsettings có dữ liệu nhạy cảm thì cân nhắc bỏ qua
+# appsettings.json
+# appsettings.Development.json

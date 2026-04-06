@@ -1,0 +1,25 @@
+﻿@page "{code?}"
+@model IndexModel
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>@Model.Title</title>
+
+    <!-- Meta tags for social media preview -->
+    <meta property="og:title" content="@Model.Title">
+    <meta property="og:description" content="@Model.Description">
+    <meta property="og:image" content="@Model.ImageUrl">
+    <meta property="og:url" content="@Model.RedirectUrl">
+
+    <!-- Redirect immediately -->
+    <script type="text/javascript">
+        window.location.href = "@Model.RedirectUrl";
+    </script>
+</head>
+<body>
+    <!-- This content will not be seen as the page redirects immediately -->
+    <a href="@Model.RedirectUrl"><img src="@Model.ImageUrl" alt="Redirecting..."></a>
+</body>
+</html>
